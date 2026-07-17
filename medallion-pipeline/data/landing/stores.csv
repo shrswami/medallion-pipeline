@@ -1,0 +1,11 @@
+store_id,store_name,region,city,state
+S01,Downtown Flagship,Northeast,New York,NY
+S02,Harbor Point,Northeast,Boston,MA
+S03,Liberty Plaza,Northeast,Philadelphia,PA
+S04,Southern Gateway,Southeast,Atlanta,GA
+S05,Coastal Retreat,Southeast,Miami,FL
+S06,Queen City Hub,Southeast,Charlotte,NC
+S07,Lakeside Mall,Midwest,Chicago,IL
+S08,Motor City Market,Midwest,Detroit,MI
+S09,Pacific Center,West,Los Angeles,CA
+S10,Bayview Gallery,West,San Francisco,CA

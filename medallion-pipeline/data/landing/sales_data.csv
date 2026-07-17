@@ -1,0 +1,53 @@
+transaction_id,transaction_date,store_id,product_id,product_name,category,quantity,unit_price,total_amount,customer_segment,payment_method
+T0001,2024-01-15,S01,P001,Wireless Mouse,Electronics,2,19.99,39.98,Loyal,Credit Card
+T0002,01/15/2024,S02,P002,USB-C Cable,electronics,3,9.50,28.50,Premium,Debit Card
+T0003,01-15-2024,S01,P003,Laptop Stand,ELECTRONICS,1,35.00,35.00,Standard,PayPal
+T0004,2024-01-16,,P004,Portable Charger,Elec.,4,15.75,63.00,Bgt,Credit Card
+T0005,01/16/2024,S03,P005,Noise Cancelling Headphones,Electronics,1,89.99,89.99,Premium,Credit Card
+T0006,01-17-2024,S02,P006,Smartphone Case,electronics,5,7.99,39.95,Loyal,Debit Card
+T0007,2024-01-17,S04,P007,4K Monitor,ELECTRONICS,1,279.99,279.99,Standard,PayPal
+T0008,01/18/2024,S01,P008,Wireless Keyboard,Elec.,2,45.00,90.00,Prem,Credit Card
+T0009,01-18-2024,S03,P009,Tablet Stand,Electronics,-1,24.00,-24.00,Budget,Cash
+T0010,2024-01-18,S02,P010,Webcam,electronics,1,54.99,54.99,Standard,Debit Card
+T0011,2024-01-19,S04,P011,Bluetooth Speaker,ELECTRONICS,2,59.99,119.98,Loyal,Credit Card
+T0012,01/19/2024,S01,P012,Desk Lamp,Elec.,3,22.50,67.50,Std,PayPal
+T0013,01-19-2024,,P013,Wireless Earbuds,Electronics,1,74.99,74.99,Premium,Debit Card
+T0014,2024-01-20,S02,P014,Portable SSD,electronics,1,129.99,129.99,Bgt,Credit Card
+T0015,01/20/2024,S03,P015,Gaming Mouse,ELECTRONICS,2,49.99,99.98,Standard,Cash
+T0016,01-21-2024,S01,P016,Desk Organizer,Elec.,1,18.00,18.00,Loyal,PayPal
+T0017,2024-01-21,S04,P017,Ergonomic Chair,Electronics,1,149.99,149.99,Prem,Debit Card
+T0018,01/21/2024,S03,P018,Monitor Arm,electronics,2,34.50,69.00,Standard,Credit Card
+T0019,01-22-2024,S02,P019,External Hard Drive,ELECTRONICS,1,99.99,99.99,Budget,Cash
+T0020,2024-01-22,,P020,Wireless Adapter,Elec.,3,12.00,36.00,Premium,Debit Card
+T0021,01/23/2024,S04,P021,Smart Light Bulb,Electronics,4,11.99,47.96,Loyal,Credit Card
+T0022,01-23-2024,S01,P022,VR Headset,electronics,1,299.99,299.99,Bgt,PayPal
+T0023,2024-01-24,S03,P023,USB Hub,ELECTRONICS,2,14.99,29.98,Standard,Debit Card
+T0024,01/24/2024,S02,P024,HDMI Cable,Elec.,3,8.99,26.97,Premium,Credit Card
+T0025,01-25-2024,S04,P025,Graphics Tablet,Electronics,1,129.50,129.50,Standard,Cash
+T0026,2024-01-25,S01,P026,Desk Fan,electronics,2,21.00,42.00,Prem,PayPal
+T0027,01/26/2024,S03,P027,Wireless Charger,ELECTRONICS,1,29.99,29.99,Budget,Debit Card
+T0028,01-26-2024,,P028,Smartwatch,Elec.,2,199.99,399.98,Loyal,Credit Card
+T0029,2024-01-27,S02,P029,Portable Projector,Electronics,-1,229.99,-229.99,Standard,Cash
+T0030,01/27/2024,S04,P030,Noise Reduction Mic,electronics,1,49.99,49.99,Premium,Debit Card
+T0031,01-28-2024,S03,P031,Charging Station,ELECTRONICS,1,39.99,39.99,Standard,PayPal
+T0032,2024-01-28,S01,P032,Data Cable Set,Elec.,5,6.99,34.95,Bgt,Credit Card
+T0033,01/29/2024,S02,P033,Smart Thermostat,Electronics,1,189.99,189.99,Prem,Debit Card
+T0034,01-29-2024,S04,P034,Wireless Speaker,electronics,2,79.99,159.98,Loyal,Cash
+T0035,2024-01-30,,P035,Smart Doorbell,ELECTRONICS,1,99.99,99.99,Standard,PayPal
+T0036,01/30/2024,S03,P036,RFID Wallet,Elec.,1,24.99,24.99,Budget,Credit Card
+T0037,01-31-2024,S01,P037,Portable Router,Electronics,1,59.00,59.00,Standard,Debit Card
+T0038,2024-01-31,S02,P038,Camera Tripod,electronics,1,34.99,34.99,Premium,Cash
+T0039,01/31/2024,S04,P039,Smart Plug,ELECTRONICS,3,14.50,43.50,Loyal,PayPal
+T0040,02/01/2024,S03,P040,Noise Cancelling Earbuds,Elec.,2,79.00,158.00,Bgt,Credit Card
+T0041,02-01-2024,S01,P041,LED Strip Lights,Electronics,1,22.50,22.50,Standard,Debit Card
+T0042,2024-02-01,S02,P042,Action Camera,electronics,1,249.99,249.99,Premium,Cash
+T0043,02/02/2024,,P043,Electric Scooter,ELECTRONICS,1,399.99,399.99,Bgt,PayPal
+T0044,02/02/2024,S04,P044,Bluetooth Tracker,Elec.,2,15.00,30.00,Loyal,Credit Card
+T0045,2024-02-03,S03,P045,Smart Water Bottle,Electronics,1,39.99,39.99,Standard,Debit Card
+T0046,02/03/2024,S01,P046,Portable Blender,electronics,-1,59.99,-59.99,Premium,Cash
+T0047,02/04/2024,S02,P047,Home Security Camera,ELECTRONICS,1,129.99,129.99,Standard,PayPal
+T0048,02/04/2024,S04,P048,Fitness Tracker,Elec.,2,89.99,179.98,Bgt,Credit Card
+T0049,2024-02-05,S03,P049,Wireless Gamepad,Electronics,1,49.99,49.99,Loyal,Debit Card
+T0050,02/05/2024,S01,P050,Digital Photo Frame,electronics,1,74.50,74.50,Std,Cash
+T0001,2024-01-15,S01,P001,Wireless Mouse,Electronics,2,19.99,39.98,Loyal,Credit Card
+T0025,01-25-2024,S04,P025,Graphics Tablet,Electronics,1,129.50,129.50,Standard,Cash

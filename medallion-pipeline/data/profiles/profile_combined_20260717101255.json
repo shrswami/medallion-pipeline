@@ -1,0 +1,121 @@
+{
+  "run_id": "a1569a1b-d985-4e9a-9abb-0da23ea3d788",
+  "task_description": "Profile uploaded files and save combined profile. Goal: Profile data and generate Bronze STTM.",
+  "file_inspection": {
+    "C:\\Users\\shrswami\\Desktop\\Class\\Pilot\\medallion-pipeline\\data\\landing\\products.csv": {
+      "shape": [
+        20,
+        4
+      ],
+      "columns": [
+        "product_id",
+        "product_name",
+        "category",
+        "standard_price"
+      ],
+      "dtypes": {
+        "product_id": "str",
+        "product_name": "str",
+        "category": "str",
+        "standard_price": "float64"
+      },
+      "sample_values": {
+        "product_id": [
+          "P001",
+          "P002",
+          "P003"
+        ],
+        "product_name": [
+          "iPhone 15",
+          "Samsung Galaxy S24",
+          "AirPods Pro"
+        ],
+        "category": [
+          "Electronics",
+          "Electronics",
+          "Electronics"
+        ],
+        "standard_price": [
+          999.99,
+          849.99,
+          249.99
+        ]
+      }
+    }
+  },
+  "statistics": {
+    "C:\\Users\\shrswami\\Desktop\\Class\\Pilot\\medallion-pipeline\\data\\landing\\products.csv": {
+      "row_count": 20,
+      "columns": {
+        "product_id": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 20,
+          "sample_values": [
+            "P001",
+            "P002",
+            "P003",
+            "P004",
+            "P005"
+          ]
+        },
+        "product_name": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 20,
+          "sample_values": [
+            "iPhone 15",
+            "Samsung Galaxy S24",
+            "AirPods Pro",
+            "Sony WH-1000XM5",
+            "Levi's 501 Jeans"
+          ]
+        },
+        "category": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 5,
+          "sample_values": [
+            "Electronics",
+            "Apparel",
+            "Home & Kitchen",
+            "Sports",
+            "Beauty"
+          ]
+        },
+        "standard_price": {
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 19,
+          "min": 12.99,
+          "max": 999.99,
+          "mean": 259.2405
+        }
+      }
+    }
+  },
+  "semantic_meanings": [
+    {
+      "file": "C:\\Users\\shrswami\\Desktop\\Class\\Pilot\\medallion-pipeline\\data\\landing\\products.csv",
+      "semantic_meanings": [
+        "tabular",
+        "transaction data",
+        "product catalog"
+      ]
+    }
+  ],
+  "join_keys": [
+    "product_id",
+    "store_id",
+    "transaction_id"
+  ],
+  "quality_notes": [
+    "Check duplicate transaction_id values.",
+    "Verify mixed date formats are parsed correctly.",
+    "Inspect inconsistent category casing and missing store_ids."
+  ]
+}

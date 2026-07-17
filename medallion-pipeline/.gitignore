@@ -1,0 +1,36 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment files with secrets
+.env
+.env.*
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Chroma database files
+.chroma/
+
+# Generated data and reports
+*.parquet
+*.csv
+!data/landing/**/*.csv
+
+# Generated reports and logs
+reports/
+audit_logs/
+
+# OS files
+.DS_Store
+Thumbs.db

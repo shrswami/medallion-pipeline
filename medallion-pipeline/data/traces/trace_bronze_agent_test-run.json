@@ -1,0 +1,22 @@
+{
+  "agent": "bronze_agent",
+  "run_id": "test-run",
+  "started_at": "2026-07-16T18:42:26.743894+00:00",
+  "input": {
+    "input_files": [
+      "C:\\Users\\shrswami\\AppData\\Local\\Temp\\pytest-of-shrswami\\pytest-3\\test_execute_bronze_returns_pa0\\data.csv"
+    ],
+    "sttm_path": "C:\\Users\\shrswami\\AppData\\Local\\Temp\\pytest-of-shrswami\\pytest-3\\test_execute_bronze_returns_pa0\\bronze_sttm.csv",
+    "task_description": "run bronze"
+  },
+  "plan": null,
+  "tool_calls": [],
+  "reasoning_steps": [],
+  "output": {
+    "output_paths": [
+      "C:\\Users\\shrswami\\AppData\\Local\\Temp\\pytest-of-shrswami\\pytest-3\\test_execute_bronze_returns_pa0\\data_bronze.parquet"
+    ]
+  },
+  "duration_seconds": 0.0122,
+  "status": "success"
+}

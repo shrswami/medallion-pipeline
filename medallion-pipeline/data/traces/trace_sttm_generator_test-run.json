@@ -1,0 +1,17 @@
+{
+  "agent": "sttm_generator",
+  "run_id": "test-run",
+  "started_at": "2026-07-16T18:42:31.769869+00:00",
+  "input": {
+    "profile_path": "C:\\Users\\shrswami\\AppData\\Local\\Temp\\pytest-of-shrswami\\pytest-3\\test_falls_back_to_local_gener0\\profile.json",
+    "task_description": "test"
+  },
+  "plan": null,
+  "tool_calls": [],
+  "reasoning_steps": [],
+  "output": {
+    "sttm_path": "C:\\Users\\shrswami\\Desktop\\Class\\Pilot\\medallion-pipeline\\data\\sttm\\bronze_sttm_test-run.csv"
+  },
+  "duration_seconds": 0.0036,
+  "status": "success"
+}

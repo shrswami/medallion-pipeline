@@ -1,0 +1,22 @@
+{
+  "agent": "gold_agent",
+  "run_id": "test-run",
+  "started_at": "2026-07-16T18:42:26.996643+00:00",
+  "input": {
+    "input_files": [
+      "C:\\Users\\shrswami\\AppData\\Local\\Temp\\pytest-of-shrswami\\pytest-3\\test_execute_gold_returns_path0\\sales.parquet"
+    ],
+    "sttm_path": "C:\\Users\\shrswami\\AppData\\Local\\Temp\\pytest-of-shrswami\\pytest-3\\test_execute_gold_returns_path0\\gold_sttm.csv",
+    "task_description": "run gold"
+  },
+  "plan": null,
+  "tool_calls": [],
+  "reasoning_steps": [],
+  "output": {
+    "output_paths": [
+      "C:\\Users\\shrswami\\AppData\\Local\\Temp\\pytest-of-shrswami\\pytest-3\\test_execute_gold_returns_path0\\sales_summary.parquet"
+    ]
+  },
+  "duration_seconds": 0.0232,
+  "status": "success"
+}

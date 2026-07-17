@@ -1,0 +1,22 @@
+{
+  "agent": "bronze_agent",
+  "run_id": "27b90936-02d7-470f-a9d5-872393ec2f6e",
+  "started_at": "2026-07-17T09:37:59.509277+00:00",
+  "input": {
+    "input_files": [
+      "C:\\Users\\shrswami\\Desktop\\Class\\Pilot\\medallion-pipeline\\data\\landing\\products.csv"
+    ],
+    "sttm_path": "C:\\Users\\shrswami\\Desktop\\Class\\Pilot\\medallion-pipeline\\data\\sttm\\bronze_sttm_27b90936-02d7-470f-a9d5-872393ec2f6e.csv",
+    "task_description": "Execute Bronze ingestion using STTM C:\\Users\\shrswami\\Desktop\\Class\\Pilot\\medallion-pipeline\\data\\sttm\\bronze_sttm_27b90936-02d7-470f-a9d5-872393ec2f6e.csv. Goal: Execute Bronze ingestion"
+  },
+  "plan": null,
+  "tool_calls": [],
+  "reasoning_steps": [],
+  "output": {
+    "output_paths": [
+      "C:\\Users\\shrswami\\Desktop\\Class\\Pilot\\medallion-pipeline\\data\\bronze_layer\\products_bronze.parquet"
+    ]
+  },
+  "duration_seconds": 5.6745,
+  "status": "success"
+}

@@ -1,0 +1,12 @@
+{
+  "agent": "supervisor",
+  "run_id": "a80e4032-e2cb-4b06-b1fa-c95366bf79d5",
+  "started_at": "2026-07-16T18:30:32.859909+00:00",
+  "input": {},
+  "plan": null,
+  "tool_calls": [],
+  "reasoning_steps": [],
+  "output": {},
+  "duration_seconds": 0.0016,
+  "status": "skipped"
+}

@@ -1,0 +1,19 @@
+{
+  "agent": "silver_agent",
+  "run_id": "1bcb4ed3-663c-46a8-abda-dc47bdc50b71",
+  "started_at": "2026-07-17T04:11:42.945778+00:00",
+  "input": {
+    "input_files": [
+      "C:\\Users\\shrswami\\Desktop\\Class\\Pilot\\medallion-pipeline\\data\\bronze_layer\\products_bronze.parquet"
+    ],
+    "sttm_path": "C:\\Users\\shrswami\\Desktop\\Class\\Pilot\\medallion-pipeline\\data\\sttm\\silver_sttm_1bcb4ed3-663c-46a8-abda-dc47bdc50b71.csv",
+    "task_description": "Execute Silver ingestion using STTM C:\\Users\\shrswami\\Desktop\\Class\\Pilot\\medallion-pipeline\\data\\sttm\\silver_sttm_1bcb4ed3-663c-46a8-abda-dc47bdc50b71.csv. Goal: Execute Silver ingestion"
+  },
+  "plan": null,
+  "tool_calls": [],
+  "reasoning_steps": [],
+  "output": {},
+  "duration_seconds": 0.0068,
+  "status": "failed",
+  "error": "Could not initialize GitHub LLMcannot import name 'ChatOpenAI' from 'langchain.chat_models' (c:\\Users\\shrswami\\Desktop\\Class\\Pilot\\.venv\\Lib\\site-packages\\langchain\\chat_models\\__init__.py)"
+}
